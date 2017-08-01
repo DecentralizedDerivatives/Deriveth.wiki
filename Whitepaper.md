@@ -69,11 +69,8 @@ Conclusion
 A decentralized framework for OTC peer-to-peer swaps will allow participants to engage in financial derivatives without the need for a centralized website, exchange or clearing house.  Smart contracts structured as capped, uncleared, fully collateralized swaps provide significant cost benefit and risk mitigation abilities to participants.  It is likely that these products will be under the regulation of the CFTC and in the U.S. are currently legal only with proper reporting and for eligible contract participants. The decentralization of derivatives in a trustless and central counterparty-less format has arrived.  As volumes on the Ethereum network and in cryptocurrencies grow, these contracts will provide a significant pool of capital to access for new and existing swap participants in cryptocurrency-based, custom and illiquid contracts.  
 For those seeking to hold customer funds or enter into/ execute swaps on behalf of U.S. customers, full registration requirements can be found via the CFTC’s website and the National Futures Association’s website.     
 
-The Decentralized Derivatives Association (DDA) has created full demos and sample code for creating decentralized swaps, scanning the blockchain for open swaps, viewing details and entering into these contracts.  We also provide many oracles for public use with methodology and detailed user guides.  Please visit our Github page for more information at: www.github.com/DecentralizedDerivatives.
-
-If you are interested in customized oracles, need assistance in writing swaps contracts, or have questions about our methodology and/or services, please contact us at [enter email].
-
+The Decentralized Derivatives Association (DDA) has created full demos and sample code for creating decentralized swaps, scanning the blockchain for open swaps, viewing details and entering into these contracts.  We also provide many oracles for public use with methodology and detailed user guides.  Please visit our Github page for more information at: [Add link to Github profile]. 
+If you are interested in customized oracles, need assistance in writing swaps contracts, or have questions about our methodology and/or services, please visit our website at [website].
 Notes and Further Reading
 Bitcoin Whitepaper- https://bitcoin.org/bitcoin.pdf 
 Ethereum Whitepaper- https://github.com/ethereum/wiki/wiki/White-Paper  
-
