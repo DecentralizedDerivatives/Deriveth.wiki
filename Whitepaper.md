@@ -71,7 +71,7 @@ allow Bob to upload a smart contract onto the network, Alice can verify it and t
 run by the network and determines the value. This process creates a homogenous computing
 environment with all of the details laid out in code.
 
-## ## ## The Product
+## The Product
 
 Below is an example of an over-the-counter (OTC) contract on the Ethereum network. The base
 financial derivative described is a fully collateralized, uncleared, capped swap.
@@ -104,7 +104,7 @@ The return is specified by the formula:
 Note that the sample contract in Figure 1 uses a cryptocurrency as the reference rate however any
 product or rate can be used.
 
-### ### ### Blockchain enabled OTC transparency
+### Blockchain enabled OTC transparency
 
 In the current OTC framework for most uncleared swaps, parties are matched by dealers who either
 take one side of the trade themselves or solicit other dealers / swap participants through a request-forquote
@@ -119,7 +119,7 @@ swap, broadcast the available transaction to the network and allow dealers or ot
 decide if they accept. By standardizing contract formats and creating best practices for customers, a
 robust and truly transparent OTC market can be created on the Ethereum network.
 
-### ### ### Details
+### Details
 
 Parties may create swaps by calling a Creator contract, which writes a swap contract for the party using
 a secure and standardized contract format. Once the swap is written, ownership and execution of the
@@ -156,7 +156,7 @@ decentralized technology is regulatory uncertainty. The following section attemp
 regulatory framework for cryptocurrency derivatives and should give regulators ease to know that the
 existing law is being heeded and these products require no regulatory sandbox or relief.
 
-The Clearing Mechanism
+### The Clearing Mechanism
 
 Although financial swaps proposed on the Ethereum network are uncleared, the full collateralization
 renders the distinction moot. Regulations on derivatives focus on three areas: who is holding customer
@@ -211,14 +211,14 @@ pass on jurisdiction, deeming any fully collateralized technology neither a comm
 derivative within their purview. As more liquidity moves to public blockchains, regulators should take
 the opportunity to monitor systematic risk, promote safe investor behavior and provide the foresight to
 not limit new technologies and opportunities.
-## ## ## The Future
+## The Future
 
-* * * * * Oraclize Master Contract
-* * * * * Offsets and Netting
-* * * * * Tokenizable Swap
-* * * * * Full Service Brokerage
+* Oraclize Master Contract
+* Offsets and Netting
+* Tokenizable Swap
+* Full Service Brokerage
 
-## ## ## Conclusion
+## Conclusion
 
 A decentralized framework for OTC peer-to-peer swaps will allow participants to engage in financial
 derivatives without the need for a centralized website, exchange or clearing house. Smart contracts
@@ -235,19 +235,17 @@ Ethereum blockchain. For those seeking to hold customer funds or enter into/ exe
 of U.S. customers, full registration requirements can be found via the CFTC’s website and the National
 Futures Association’s website.10 11
 
-_____Disclaimer: This paper in no way intends to give legal advice or imply the thoughts or future actions of_____
-_____any regulatory agency. For the decentralized swaps proposed in this paper, all reporting and eligibility_____
-_____requirements are the responsibilities of the individual parties involved in the swap._____
+_Disclaimer: This paper in no way intends to give legal advice or imply the thoughts or future actions of any regulatory agency. For the decentralized swaps proposed in this paper, all reporting and eligibility_
+_requirements are the responsibilities of the individual parties involved in the swap._
 
-_____The Decentralized Derivatives Association (DDA) has open contract factories ready to create your next_____
-_____financial swap. DDA has also created full demos and sample code for creating decentralized swaps,_____
-_____scanning the blockchain for open swaps, viewing details and entering into these contracts. We also_____
-_____provide many oracles for public use with methodology and detailed user guides. Please visit our Github_____
-_____page for more information at: www.github.com/DecentralizedDerivatives_____
+_The Decentralized Derivatives Association (DDA) has open contract factories ready to create your next_
+_financial swap. DDA has also created full demos and sample code for creating decentralized swaps,_
+_scanning the blockchain for open swaps, viewing details and entering into these contracts. We also_
+_provide many oracles for public use with methodology and detailed user guides. Please visit our Github page for more information at: www.github.com/DecentralizedDerivatives_
 
-_____For those interested in updates, customized oracles, need assistance in executing swaps contracts, or_____
-_____have questions about our methodology and/or services, please visit our website at_____
-_____www.decentralizedderivatives.org_____
+_For those interested in updates, customized oracles, need assistance in executing swaps contracts, or_
+_have questions about our methodology and/or services, please visit our website at _
+_www.decentralizedderivatives.org_
 
 Notes and Further Reading
 Bitcoin Whitepaper- https://bitcoin.org/bitcoin.pdf
