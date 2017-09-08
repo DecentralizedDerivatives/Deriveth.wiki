@@ -6,12 +6,12 @@
 Many cryptocurrencies and smart contracts are beginning to take the form of financial derivatives. Although the technologies behind cryptocurrencies and distributed virtual machines are state-of-the-art, the underlying financial transactions fall under the category of traditional financial derivatives. Despite being an initial ambition of many blockchain platforms, there are currently no options for decentralized financial contracts. In addition, US customers have very limited options for any leveraged or bidirectional exposure to cryptocurrencies. The solution is in decentralized smart contract derivatives taking the form of fully collateralized, uncleared, capped swaps executed in a peer-to-peer manner through the Ethereum infrastructure. Growing volumes and efficiency on decentralized networks have created the appropriate environment to introduce
 
 Table of Contents
-• Introduction to Blockchains, Decentralized Application Platforms and Existing Concepts
-• The Product
-• Security and Legal Concerns
-• The Future
-• Conclusion
-• Notes and Further Reading
+* Introduction to Blockchains, Decentralized Application Platforms and Existing Concepts
+* The Product
+* Security and Legal Concerns
+* The Future
+* Conclusion
+* Notes and Further Reading
 
 ## Introduction
 
