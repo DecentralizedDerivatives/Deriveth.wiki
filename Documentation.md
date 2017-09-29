@@ -31,22 +31,27 @@ Documentation is noted in three ways: From the Remix Solidity Browser, From the 
 
 Remix: Before you can use the Remix browser, you'll need to download metamask here: https://metamask.io/
 
-For now, you'll need to connect to the Ropsten test network until the contracts are out of Beta. In order to get Ropsten testnet Ether, you can email info@decentralizedderivatives.org with your Ropsten address. The Reddit/r/ethdev also gives out Ropsten for a different route: https://www.reddit.com/r/ethdev/comments/61zdn8/if_you_need_some_ropsten_testnet_ethers/ .
+For now, you'll need to connect to the Ropsten test network until the contracts are out of Beta. In order to get Ropsten testnet Ether, you can email info@decentralizedderivatives.org with your Ropsten address. The Reddit/r/ethdev also gives out Ropsten : https://www.reddit.com/r/ethdev/comments/61zdn8/if_you_need_some_ropsten_testnet_ethers/ .
 
 Once you have metamask with Ether, go to the remix browser at:https://ethereum.github.io/browser-solidity/
 
 Paste the following into the code field (delete everything else):
 
-  pragma solidity ^0.4.16;
-  import "https://github.com/DecentralizedDerivates/Deriveth/Factory.sol";
+      pragma solidity ^0.4.16;
+      import "https://github.com/DecentralizedDerivates/Deriveth/Factory.sol";
+
 Now follow the instructions for each part:
 
 To create a swap
 
-  Factory - AtAddress("0x...")
-    Enter .01 as value
-    · Click Factory.CreateContract
-    · Copy Returned Address (your new Swap!)
+    *  Go to the 'Run' tab in Remix and click the Factory contact - AtAddress(0x...cf)  //place the Ropsten address of the Factory (found above) in the field.
+
+    * Enter .01 as value
+
+    * Click Factory.CreateContract
+
+    * Copy Returned Address from event logs (your new Swap!)
+
 To enter in details of your purchased contract:
 
   Swap - At address and enter the newly created Swap contract (e.g. 0x35d6a51eee77422820dcc7c51ab9148899a24daf  ) (note no quotation)
