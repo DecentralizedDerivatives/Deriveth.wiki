@@ -1,1 +1,2 @@
-Welcome to the Deriveth wiki!
+Let's revolutionize the world of risk transfer
+
