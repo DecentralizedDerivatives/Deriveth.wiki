@@ -81,8 +81,9 @@ Node.js:
         const fs = require('fs');
         const Tx = require('ethereumjs-tx')
         const web3 = new Web3(new Web3.providers.HttpProvider("https://ropsten.infura.io"));
-   //Now go get the factory ABI
-        var abi = factory ABI (https://github.com/DecentralizedDerivatives/Deriveth/blob/master/abi)
+   //Now go get the factory ABI (https://github.com/DecentralizedDerivatives/Deriveth/blob/master/abi)
+
+        var abi = factory ABI
         var contractAddress ="0x8d3cbc2cba343b97f656428eafa857ee01bda53b";
         var _ = require('lodash');
         var SolidityFunction = require('web3/lib/web3/function');
@@ -124,13 +125,15 @@ Node.js:
             }
         });
 
-        //To interact with Swap
+   //To interact with Swap
+
         var abi = swapAbi
         var sContract = web3.eth.contract(abi);
         var contractAddress = "0xBd47D26065E97Cd8Db600687c64747efFB473c9A";
         var sInstance = sContract.at(contractAddress)
 
-        //To create swap
+   //To create swap
+
         var SolidityFunction = require('web3/lib/web3/function');
         var solidityFunction = new SolidityFunction('', _.find(abi, { name: 'CreateSwap' }), '');
         
@@ -166,14 +169,16 @@ Node.js:
         });
         
 
-        //To view details and enter a swap
+    //To view details and enter a swap
+
          console.log('Notional-', sInstance.notional.call().toNumber(), ' Long-',sInstance.long.call(),' Long Margin-',sInstance.lmargin.call().toNumber(),' Short Margin-',sInstance.smargin.call().toNumber(),' StartDate-',web3.toAscii(sInstance.startDate.call()),' endDate-',web3.toAscii(sInstance.endDate.call()));
 
-        To enter, do same steps as above, but delete your margin from the payloadData:
+    To enter, do same steps as above, but delete your margin from the payloadData:
+
         var solidityFunction = new SolidityFunction('', _.find(abi, { name: 'EnterSwap' }), '');
         var payloadData = solidityFunction.toPayload([true,1, 10, true, web3.fromAscii("20170714"),web3.fromAscii("20170717")]).data;
 
-        //Then calculate and Pay
+   //Then calculate and Pay
         var solidityFunction = new SolidityFunction('', _.find(abi, { name: 'Calculate' }), '');
         var payloadData = solidityFunction.toPayload([]).data;
         var rawTx = {
@@ -195,23 +200,25 @@ Node.js:
             data: payloadData,
             chainId:3
         };
+
+
 MyEther Wallet:
 
   Download and install metamask: https://metamask.io/
 
   Go to: https://www.myetherwallet.com/#contracts  
 
-  Enter in contract Address from above.  
+      Enter in contract Address from above.  
 
-  Enter abi ---  [{"constant":true,"inputs":[],"name":"creator","outputs":[{"name":"","type":"address"}],"payable":false,"type":"function"},{"constant":false,"inputs":[],"name":"createContract","outputs":[{"name":"","type":"address"}],"payable":true,"type":"function"},{"constant":false,"inputs":[{"name":"_fee","type":"uint256"}],"name":"setFee","outputs":[],"payable":false,"type":"function"},{"constant":true,"inputs":[{"name":"","type":"uint256"}],"name":"newContracts","outputs":[{"name":"","type":"address"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"fee","outputs":[{"name":"","type":"uint256"}],"payable":false,"type":"function"},{"constant":false,"inputs":[],"name":"withdrawFee","outputs":[],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"oracleID","outputs":[{"name":"","type":"address"}],"payable":false,"type":"function"},{"inputs":[{"name":"_oracleID","type":"address"}],"payable":false,"type":"constructor"},{"anonymous":false,"inputs":[{"indexed":false,"name":"_name","type":"address"},{"indexed":false,"name":"_value","type":"address"}],"name":"Print","type":"event"}]
+      Enter abi ---  (from https://github.com/DecentralizedDerivatives/Deriveth/blob/master/abi )
 
-  Click create contract and click 'Metamask/Mist' option
-  Click connect to metamask and write
-  Type in fee (.01), and then click to make transaction.
-  Grab transaction hash, or get it from your metamask transactions
-  To get address, view transaction on Etherscan.io
-        Click the 'Internal Transactions' tab
-        The 'To' field is your new contract address
+      Click create contract and click 'Metamask/Mist' option
+      Click connect to metamask and write
+      Type in fee (.01), and then click to make transaction.
+      Grab transaction hash, or get it from your metamask transactions
+      To get address, view transaction on Etherscan.io
+            Click the 'Internal Transactions' tab
+            The 'To' field is your new contract address
 
   ............
   /*To enter open / create new contract*/
