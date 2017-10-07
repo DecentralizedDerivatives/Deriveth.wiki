@@ -176,7 +176,7 @@ Node.js:
     To enter, do same steps as above, but delete your margin from the payloadData:
 
         var solidityFunction = new SolidityFunction('', _.find(abi, { name: 'EnterSwap' }), '');
-        var payloadData = solidityFunction.toPayload([true,1, 10, true, web3.fromAscii("20170714"),web3.fromAscii("20170717")]).data;
+        var payloadData = solidityFunction.toPayload([true,1, 10, true, web3.fromAscii("20170714"),web3.fromAscii("20170717"),0,0]).data;
 
    //Then calculate and Pay
         var solidityFunction = new SolidityFunction('', _.find(abi, { name: 'Calculate' }), '');
