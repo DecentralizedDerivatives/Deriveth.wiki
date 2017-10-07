@@ -8,9 +8,9 @@ Or Gitter: https://gitter.im/deriveth
 
 Factory Contracts on Ropsten:
 
-        ETH/USD:0x222be967c2265ab0981c1686665facfe39b54f88
+      ETH/USD:0x5b08ea8fff5d2e5d31c4b2f0069fae6430045edc
 
-        BTC/USD:0x0dfdba3300d42f929ef83a996ae085f258754b44
+      BTC/USD:0x8ee64570c26fb2f968a0ad4e16e5a560631021f1
 
 Oracle Methodology can be found at:
 https://github.com/DecentralizedDerivatives/Oracles
@@ -55,14 +55,14 @@ To create a swap
 To enter in details of your purchased contract:
 
       Swap - At address and enter the newly created Swap contract (e.g. 0x35d6a51eee77422820dcc7c51ab9148899a24daf  ) (note no quotation)
-         · enter margin value (e.g. 100 eth)
+         · enter margin and premium value (e.g. 100.1 eth)
   
   To calculate the date, you will need convert the date to hex.  Say you wanted July 20th 2017 to be the start date and July 27th 2017 to be the end date.  Go to a string to hex converter (https://codebeautify.org/string-hex-converter) and type in the firsts date in the YYYYMMDD format.  20170720  and get the result (3230313730373230).  Add a 0x to the front, and this is your start date.  Do this for the end Date as well.
   
-      · Swap.createContract (ECP,margin,margin2,notional,long,startDate,endDate,cancellable) - 
-          (e.g. true,100, 100, 1000, true, 0x3230313730373230, 0x3230313730373237)
+      · Swap.createContract (ECP,margin,margin2,notional,long,startDate,endDate,long premium, short premium) - 
+          (e.g. true,100, 100, 1000, true, 0x3230313730373230, 0x3230313730373237,100,0)
 
-  Your swap is now created!  Now you need a counterpary.  To incentivize counterparties, reduce Margin2 relative to margin
+  Your swap is now created!  Now you need a counterpary.  To incentivize counterparties, reduce Margin2 relative to margin or increase the premium (long if you are long).  This is simply a payment to them to accept the swap(paid once swap is complete).  Note that the value here is in finney (1/1000 ETH), so 100 is .1 ETH. 
 To modify:
 
       Swap - At address and enter the newly created Swap contract (e.g. 0x35d6a51eee77422820dcc7c51ab9148899a24daf  ) (note no quotation)
@@ -72,7 +72,7 @@ To enter as counterparty:
 
         · Find swap at addresss like above
         · enter margin2 value (e.g. 100 eth)
-        · Enter swap with details of swap (besides your margin2 value ) Swap.EnterSwap (ECP,margin,notional,long,startDate,endDate,cancellable) - (e.g. true,100, 1000, true,  0x3230313730373230, 0x3230313730373237)
+        · Enter swap with details of swap (besides your margin2 value ) Swap.EnterSwap (ECP,margin,notional,long,startDate,endDate,long premium, short premium) - (e.g. true,100, 1000, true,  0x3230313730373230, 0x3230313730373237,100,0)
     To calculate/pay Swap: Once the enddate has past: · One party needs to click Swap.Calculate() (check currentState to see if this has been done (will be 2 once done)) · Each party can now click Swap.PaySwap() to retrieve their payout
 
 Node.js:
