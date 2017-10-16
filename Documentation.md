@@ -33,12 +33,12 @@ Remix: Before you can use the Remix browser, you'll need to download metamask he
 
 For now, you'll need to connect to the Ropsten test network until the contracts are out of Beta. In order to get Ropsten testnet Ether, you can email info@decentralizedderivatives.org with your Ropsten address. The Reddit/r/ethdev also gives out Ropsten : https://www.reddit.com/r/ethdev/comments/61zdn8/if_you_need_some_ropsten_testnet_ethers/ .
 
-Once you have metamask with Ether, go to the remix browser at:https://ethereum.github.io/browser-solidity/
+Once you have metamask with Ether, go to the remix browser at:   https://ethereum.github.io/browser-solidity/
 
 Paste the following into the code field (delete everything else):
 
       pragma solidity ^0.4.16;
-      import "https://github.com/DecentralizedDerivates/Deriveth/Factory.sol";
+      import "https://github.com/DecentralizedDerivatives/Deriveth/Factory.sol"; 
 
 Now follow the instructions for each part:
 
