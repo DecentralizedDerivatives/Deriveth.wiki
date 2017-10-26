@@ -60,7 +60,7 @@ To enter in details of your purchased contract:
   To calculate the date, you will need convert the date to hex.  Say you wanted July 20th 2017 to be the start date and July 27th 2017 to be the end date.  Go to a string to hex converter (https://codebeautify.org/string-hex-converter) and type in the firsts date in the YYYYMMDD format.  20170720  and get the result (3230313730373230).  Add a 0x to the front, and this is your start date.  Do this for the end Date as well.
   
       · Swap.createContract (ECP,margin,margin2,notional,long,startDate,endDate,long premium, short premium) - 
-          (e.g. true,100, 100, 1000, true, 0x3230313730373230, 0x3230313730373237,100,0)
+          (e.g. true,100, 100, 1000, true, "0x3230313730373230", "0x3230313730373237",100,0)
 
   Your swap is now created!  Now you need a counterpary.  To incentivize counterparties, reduce Margin2 relative to margin or increase the premium (long if you are long).  This is simply a payment to them to accept the swap(paid once swap is complete).  Note that the value here is in finney (1/1000 ETH), so 100 is .1 ETH. 
 To modify:
