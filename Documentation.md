@@ -72,7 +72,7 @@ To enter as counterparty:
 
         · Find swap at addresss like above
         · enter margin2 value (e.g. 100 eth)
-        · Enter swap with details of swap (besides your margin2 value ) Swap.EnterSwap (ECP,margin,notional,long,startDate,endDate,long premium, short premium) - (e.g. true,100, 1000, true,  0x3230313730373230, 0x3230313730373237,100,0)
+        · Enter swap with details of swap (besides your margin2 value ) Swap.EnterSwap (ECP,margin,notional,long,startDate,endDate,long premium, short premium) - (e.g. true,100, 1000, true,  "0x3230313730373230", "0x3230313730373237",100,0)
     To calculate/pay Swap: Once the enddate has past: · One party needs to click Swap.Calculate() (check currentState to see if this has been done (will be 2 once done)) · Each party can now click Swap.PaySwap() to retrieve their payout
 
 Node.js:
