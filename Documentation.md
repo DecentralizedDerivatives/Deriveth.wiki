@@ -29,7 +29,11 @@ Documentation is noted in three ways: From the Remix Solidity Browser, From the 
 
 ***
 
-Remix: Before you can use the Remix browser, you'll need to download metamask here: https://metamask.io/
+Remix: 
+
+Watch the video: https://www.youtube.com/watch?v=jZf2oWrkaxs&feature=youtu.be 
+
+Before you can use the Remix browser, you'll need to download metamask here: https://metamask.io/
 
 For now, you'll need to connect to the Ropsten test network until the contracts are out of Beta. The Reddit/r/ethdev gives out Ropsten : https://www.reddit.com/r/ethdev/comments/61zdn8/if_you_need_some_ropsten_testnet_ethers/ . If that doesn't work, send us an email for some: info@decentralizedderivatives.org. 
 
